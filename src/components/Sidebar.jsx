@@ -1,45 +1,4 @@
-// function Sidebar() {
-//   return (
-//     <div className="sidebar">
-//       <h2>Filters</h2>
 
-//       <h3>Category</h3>
-
-//       <label>
-//         <input type="checkbox" />
-//         Electronics
-//       </label>
-
-//       <label>
-//         <input type="checkbox" />
-//         Apparel
-//       </label>
-
-//       <label>
-//         <input type="checkbox" />
-//         Footwear
-//       </label>
-
-//       <h3>Price Range</h3>
-
-//       <input type="range" />
-
-//       <h3>Minimum Rating</h3>
-
-//       <label><input type="radio" name="rating" />1 Star</label>
-
-//       <label><input type="radio" name="rating" />2 Stars</label>
-
-//       <label><input type="radio" name="rating" />3 Stars</label>
-
-//       <label><input type="radio" name="rating" />4 Stars</label>
-
-//       <label><input type="radio" name="rating" />5 Stars</label>
-//     </div>
-//   );
-// }
-
-// export default Sidebar;
 
 
 import SortDropdown from "./SortDropdown";
